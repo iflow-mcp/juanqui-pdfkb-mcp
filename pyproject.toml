@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "pdfkb-mcp"
+name = "iflow-mcp_juanqui-pdfkb-mcp"
 dynamic = ["version"]
 description = "A Model Context Protocol server for managing PDF documents with vector search capabilities"
 readme = "README.md"
@@ -166,17 +166,17 @@ web = [
 
 all = [
     # Include all optional dependency groups
-    "pdfkb-mcp[dev]",
-    "pdfkb-mcp[web]",
-    "pdfkb-mcp[hybrid]",
-    "pdfkb-mcp[unstructured]",
-    "pdfkb-mcp[pymupdf4llm]",
-    "pdfkb-mcp[langchain]",
-    "pdfkb-mcp[mineru]",
-    "pdfkb-mcp[marker]",
-    "pdfkb-mcp[docling-complete]",
-    "pdfkb-mcp[llm]",
-    "pdfkb-mcp[unstructured_chunker]",
+    "iflow-mcp_juanqui-pdfkb-mcp[dev]",
+    "iflow-mcp_juanqui-pdfkb-mcp[web]",
+    "iflow-mcp_juanqui-pdfkb-mcp[hybrid]",
+    "iflow-mcp_juanqui-pdfkb-mcp[unstructured]",
+    "iflow-mcp_juanqui-pdfkb-mcp[pymupdf4llm]",
+    "iflow-mcp_juanqui-pdfkb-mcp[langchain]",
+    "iflow-mcp_juanqui-pdfkb-mcp[mineru]",
+    "iflow-mcp_juanqui-pdfkb-mcp[marker]",
+    "iflow-mcp_juanqui-pdfkb-mcp[docling-complete]",
+    "iflow-mcp_juanqui-pdfkb-mcp[llm]",
+    "iflow-mcp_juanqui-pdfkb-mcp[unstructured_chunker]",
 ]
 
 [project.urls]
@@ -186,7 +186,7 @@ Repository = "https://github.com/juanqui/pdfkb-mcp"
 Issues = "https://github.com/juanqui/pdfkb-mcp/issues"
 
 [project.scripts]
-pdfkb-mcp = "pdfkb.main:main"
+iflow-mcp_juanqui-pdfkb-mcp = "pdfkb.main:main"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/pdfkb"]
